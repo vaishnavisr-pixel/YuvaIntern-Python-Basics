@@ -1,23 +1,56 @@
-# YuvaIntern - Python Basics
 
-## Week 1 Assignment
+# YuvaIntern - Python Programming Assignments
 
-This repository contains two beginner-level Python programs.
+**Name:** Vaishnavi SR
 
-### 1. Simple Calculator
-Performs addition, subtraction, multiplication and division.
+This repository contains my Python programming assignments completed during my YuvaIntern internship.
 
-### 2. Student Marks Calculator
-Calculates total marks, percentage and grade for five subjects.
+## Week 1 - Python Basics
 
-## Concepts Used
+### Programs
+1. Simple Calculator
+2. Student Marks and Grade Calculator
+
+### Concepts Learned
 - Variables
-- Data types
-- User input
-- Arithmetic operators
-- If-else statements
-- Loops
-- Input validation
+- Data Types
+- User Input
+- Arithmetic Operators
+- If-else Statements
+- Input Validation
 
-## Language
-Python
+## Week 2 - Loops and Lists
+
+### Programs
+1. Multiplication Table
+2. Student Names and Marks Analysis
+3. Guess the Number Game
+
+### Concepts Learned
+- For Loops
+- While Loops
+- Lists
+- List Methods
+- Built-in Functions
+- Random Number Generation
+- Conditional Statements
+
+## Technologies Used
+- Python
+- Google Colab
+- GitHub
+
+## Learning Outcomes
+
+Through these assignments, I gained practical experience in Python programming, logical thinking, problem-solving, loops, lists, functions and conditional statements.
+
+## Repository Structure
+
+### Week 1
+- calculator.py
+- student_marks_calculator.py
+
+### Week 2
+- multiplication_table.py
+- student_marks_analysis.py
+- guess_the_number.py
