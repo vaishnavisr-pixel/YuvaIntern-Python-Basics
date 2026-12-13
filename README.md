@@ -54,3 +54,19 @@ Through these assignments, I gained practical experience in Python programming, 
 - multiplication_table.py
 - student_marks_analysis.py
 - guess_the_number.py
+
+## Week 3 - Functions and Dictionaries
+
+### Programs
+1. Function Example - Addition of Two Numbers
+2. Dictionary Example - Student Details
+3. Phone Book Application
+
+### Concepts Learned
+- Functions
+- Parameters and Return Values
+- Dictionaries
+- Key-Value Pairs
+- While Loops
+- Conditional Statements
+- Adding, Searching, Updating and Deleting Records
