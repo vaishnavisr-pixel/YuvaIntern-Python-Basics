@@ -1,72 +1,92 @@
 
-# YuvaIntern - Python Programming Assignments
+# YuvaIntern – Python Programming Tasks
 
-**Name:** Vaishnavi SR
+This repository contains my Python programming assignments and mini projects completed during my YuvaIntern internship.
 
-This repository contains my Python programming assignments completed during my YuvaIntern internship.
+## About the Internship
 
-## Week 1 - Python Basics
+The internship helped me develop practical Python programming skills through weekly assignments and hands-on projects.
 
-### Programs
-1. Simple Calculator
-2. Student Marks and Grade Calculator
+## Week 1 – Python Basics
 
-### Concepts Learned
-- Variables
-- Data Types
-- User Input
-- Arithmetic Operators
-- If-else Statements
-- Input Validation
+**Topics Covered:**
+- Introduction to Python
+- Variables and data types
+- Basic arithmetic operations
+- Conditional statements
 
-## Week 2 - Loops and Lists
+**Tasks:**
+- Python basics explanation
+- Simple calculator
+- Student marks calculator
 
-### Programs
-1. Multiplication Table
-2. Student Names and Marks Analysis
-3. Guess the Number Game
+## Week 2 – Loops and Problem Solving
 
-### Concepts Learned
-- For Loops
-- While Loops
-- Lists
-- List Methods
-- Built-in Functions
-- Random Number Generation
-- Conditional Statements
+**Topics Covered:**
+- For loops
+- While loops
+- Random number generation
+- Lists and data analysis
 
-## Technologies Used
+**Tasks:**
+- Multiplication table generator
+- Student marks analysis
+- Guess the Number game
+
+## Week 3 – Functions and Dictionaries
+
+**Topics Covered:**
+- Python functions
+- Dictionaries
+- Data management
+- CRUD operations
+
+**Tasks:**
+- Function examples
+- Dictionary examples
+- Phone Book application
+
+## Week 4 – Expense Tracker Mini Project
+
+**Topics Covered:**
+- CSV file handling
+- Python functions
+- Lists and dictionaries
+- Data analysis
+- File management
+
+**Tasks:**
+- Expense Tracker application
+- Add and view expenses
+- Category-wise spending summary
+- Save expenses using CSV
+- Analyze 15 sample expense records
+- Calculate total spending, highest spending category, and average daily spending
+
+**Files:**
+- `expense_tracker.py`
+- `expense_analysis.py`
+- `expenses.csv`
+
+## Tools Used
+
 - Python
 - Google Colab
 - GitHub
 
 ## Learning Outcomes
 
-Through these assignments, I gained practical experience in Python programming, logical thinking, problem-solving, loops, lists, functions and conditional statements.
+- Improved Python programming fundamentals.
+- Practiced functions, loops, and dictionaries.
+- Learned CSV file handling.
+- Developed problem-solving skills.
+- Built practical Python applications.
 
-## Repository Structure
+## Repository Link
 
-### Week 1
-- calculator.py
-- student_marks_calculator.py
+[ YuvaIntern Python Basics – GitHub Repository](https://github.com/vaishnavisr-pixel/YuvaIntern-Python-Basics)
 
-### Week 2
-- multiplication_table.py
-- student_marks_analysis.py
-- guess_the_number.py
+---
 
-## Week 3 - Functions and Dictionaries
-
-### Programs
-1. Function Example - Addition of Two Numbers
-2. Dictionary Example - Student Details
-3. Phone Book Application
-
-### Concepts Learned
-- Functions
-- Parameters and Return Values
-- Dictionaries
-- Key-Value Pairs
-- While Loops
-- Conditional Statements
-- Adding, Searching, Updating and Deleting Records
+**Author:** Vaishnavi SR  
+B.Tech Computer Science and Engineering Student
