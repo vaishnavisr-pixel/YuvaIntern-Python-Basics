@@ -41,26 +41,27 @@ The internship helped me develop practical Python programming skills through wee
 - Data management
 - CRUD operations
 
-**Tasks:**
+### Tasks:
 - Function examples
 - Dictionary examples
-- Phone Book application
+- Phone Book application using functions and dictionaries
+- Sentence Analysis program using functions and word frequency counting
 
 ## Week 4 – Expense Tracker Mini Project
 
-**Topics Covered:**
+### Topics Covered:
 - CSV file handling
 - Python functions
-- Lists and dictionaries
-- Data analysis
-- File management
+- Data storage and retrieval
+- Expense analysis
+- Category-wise spending calculation
 
-**Tasks:**
+### Tasks:
 - Expense Tracker application
 - Add and view expenses
-- Category-wise spending summary
-- Save expenses using CSV
-- Analyze 15 sample expense records
+- Category-wise expense summary
+- Save expenses to a CSV file
+- Analyze 15 sample expenses
 - Calculate total spending, highest spending category, and average daily spending
 
 **Files:**
